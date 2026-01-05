@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Student-Teacher Feedback System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-graduation-cap text-blue-600 text-2xl mr-3"></i>
+                <h1 class="text-xl font-bold text-gray-800">Student Dashboard</h1>
+            </div>
+            <button onclick="window.location.href='login.html'"
+                class="bg-red-500 hover:bg-red-600 text-white font-medium py-2 px-4 rounded-lg transition duration-200 shadow-sm flex items-center">
+                <i class="fas fa-sign-out-alt mr-2"></i> Logout
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 h-full">
+
+            <!-- Left Panel: Timetable -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col">
+                <div class="p-6 border-b border-gray-100 bg-blue-50">
+                    <h2 class="text-lg font-bold text-gray-800 flex items-center">
+                        <i class="far fa-calendar-alt mr-2 text-blue-600"></i> My Schedule
+                    </h2>
+                </div>
+                <div class="p-6 overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Time</th>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Mon</th>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Tue</th>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Wed</th>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Thu</th>
+                                <th class="text-xs font-semibold text-gray-600 p-2 border-b-2 border-gray-200">Fri</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm">
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-3 border-b border-gray-100 font-medium text-gray-500">09:00 AM</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Math</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Physics</span>
+                                </td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">Chem</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Math</span></td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-3 border-b border-gray-100 font-medium text-gray-500">10:00 AM</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">English</span>
+                                </td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Math</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Physics</span>
+                                </td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-3 border-b border-gray-100 font-medium text-gray-500">11:00 AM</td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">Chem</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">English</span>
+                                </td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Physics</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-3 border-b border-gray-100 font-medium text-gray-500">12:00 PM</td>
+                                <td colspan="5" class="p-3 text-center text-gray-400 italic bg-gray-50/50">Lunch Break
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-3 border-b border-gray-100 font-medium text-gray-500">01:00 PM</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">History</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Math</span></td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">History</span></td>
+                                <td class="p-3 border-b border-gray-100">-</td>
+                                <td class="p-3 border-b border-gray-100"><span
+                                        class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">English</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Right Panel: Notifications -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col">
+                <div class="p-6 border-b border-gray-100 bg-orange-50">
+                    <h2 class="text-lg font-bold text-gray-800 flex items-center">
+                        <i class="far fa-bell mr-2 text-orange-600"></i> Notifications
+                    </h2>
+                </div>
+                <div class="p-6 overflow-y-auto max-h-[500px]">
+                    <div class="space-y-4">
+                        <!-- Notification Item -->
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-blue-500 transition hover:shadow-md">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-semibold text-gray-800">Math Assignment Due</h3>
+                                <span class="text-xs text-gray-500">2 hrs ago</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mt-1">Please submit your calculus assignment by tomorrow
+                                evening.</p>
+                        </div>
+
+                        <!-- Notification Item -->
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-green-500 transition hover:shadow-md">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-semibold text-gray-800">Physics Class Rescheduled</h3>
+                                <span class="text-xs text-gray-500">Yesterday</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mt-1">Tomorrow's Physics lecture will be held in Room 302
+                                instead of 101.</p>
+                        </div>
+
+                        <!-- Notification Item -->
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-purple-500 transition hover:shadow-md">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-semibold text-gray-800">New Feedback Request</h3>
+                                <span class="text-xs text-gray-500">2 days ago</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mt-1">Teacher Mr. Smith has requested feedback for the last
+                                Chemistry session.</p>
+                            <a href="feedback.html"
+                                class="inline-block mt-3 text-xs font-bold text-blue-600 hover:text-blue-800">Provide
+                                Feedback &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

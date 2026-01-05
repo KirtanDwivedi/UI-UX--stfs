@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Summary - Student-Teacher Feedback System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <!-- Back Button -->
+    <a href="teacher_dashboard.html"
+        class="absolute top-6 left-6 text-gray-600 hover:text-gray-800 font-semibold flex items-center">
+        <i class="fas fa-arrow-left mr-2"></i> Back to Dashboard
+    </a>
+
+    <!-- Main Card -->
+    <div class="bg-white rounded-xl shadow-lg w-full max-w-4xl overflow-hidden">
+
+        <div class="p-8 border-b border-gray-100">
+            <h1 class="text-3xl font-bold text-gray-800">Feedback Summary</h1>
+            <div class="flex items-center text-gray-500 mt-2 space-x-4 text-sm">
+                <span><i class="fas fa-book mr-1"></i> Physics</span>
+                <span><i class="fas fa-users mr-1"></i> Class 10-A</span>
+                <span><i class="far fa-clock mr-1"></i> 24th Oct, 2023</span>
+            </div>
+        </div>
+
+        <div class="p-8">
+
+            <!-- AI Summary Section -->
+            <div class="mb-8">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                    <i class="fas fa-robot text-purple-600 mr-2"></i> Re-teaching Points (AI Generated)
+                </h2>
+
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-r-lg shadow-sm">
+                    <p class="text-gray-700 leading-relaxed text-lg italic">
+                        "Based on the feedback from 35 students, the majority have grasped the core concept of
+                        <strong>gravitational force</strong>. However, there is significant confusion regarding the
+                        <strong>difference between mass and weight</strong>. Approximately 40% of students requested a
+                        review of the <strong>mathematical formulas</strong> related to acceleration."
+                    </p>
+
+                    <div class="mt-4 pt-4 border-t border-yellow-200">
+                        <p class="font-bold text-gray-800 mb-2 text-sm">KEY TOPICS TO REVIEW:</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Mass vs. Weight distinction</li>
+                            <li>Acceleration due to gravity formula applications</li>
+                            <li>Unit conversions (Newtons vs Kg)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Stats (Optional but good for UI) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Understanding Chart Placeholder -->
+                <div class="bg-gray-50 rounded-lg p-5 border border-gray-200">
+                    <h3 class="font-bold text-gray-700 mb-2 text-sm uppercase">Understanding Level</h3>
+                    <div class="relative pt-1">
+                        <div class="flex mb-2 items-center justify-between">
+                            <div>
+                                <span
+                                    class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-green-600 bg-green-200">
+                                    Understood
+                                </span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold inline-block text-green-600">
+                                    60%
+                                </span>
+                            </div>
+                        </div>
+                        <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-green-200">
+                            <div style="width:60%"
+                                class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-green-500">
+                            </div>
+                        </div>
+
+                        <div class="flex mb-2 items-center justify-between">
+                            <div>
+                                <span
+                                    class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-red-600 bg-red-200">
+                                    Confused
+                                </span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold inline-block text-red-600">
+                                    40%
+                                </span>
+                            </div>
+                        </div>
+                        <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-red-200">
+                            <div style="width:40%"
+                                class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-red-500">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Items -->
+                <div
+                    class="bg-blue-50 rounded-lg p-5 border border-blue-100 flex flex-col justify-center items-center text-center">
+                    <i class="fas fa-chalkboard text-blue-400 text-4xl mb-3"></i>
+                    <h3 class="font-bold text-gray-800 mb-2">Next Step</h3>
+                    <p class="text-sm text-gray-600 mb-4">Schedule a review session for "Mass vs. Weight".</p>
+                    <button
+                        class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded transition">
+                        Add to Schedule
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

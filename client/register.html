@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Student-Teacher Feedback System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white p-10 rounded-xl shadow-lg w-full max-w-md">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Register</h2>
+
+        <form action="login.html"> <!-- Placeholder action -->
+            <div class="mb-5">
+                <label class="block text-gray-700 text-sm font-semibold mb-2" for="name">Full Name</label>
+                <input
+                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-blue-500 focus:bg-white focus:outline-none transition duration-200"
+                    id="name" type="text" placeholder="John Doe">
+            </div>
+
+            <div class="mb-5">
+                <label class="block text-gray-700 text-sm font-semibold mb-2" for="email">Email Address</label>
+                <input
+                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-blue-500 focus:bg-white focus:outline-none transition duration-200"
+                    id="email" type="email" placeholder="you@example.com">
+            </div>
+
+            <div class="mb-5">
+                <label class="block text-gray-700 text-sm font-semibold mb-2" for="password">Password</label>
+                <input
+                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-blue-500 focus:bg-white focus:outline-none transition duration-200"
+                    id="password" type="password" placeholder="••••••••">
+            </div>
+
+            <div class="mb-6">
+                <label class="block text-gray-700 text-sm font-semibold mb-2" for="role">I am a...</label>
+                <div class="relative">
+                    <select
+                        class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-blue-500 focus:bg-white focus:outline-none transition duration-200 appearance-none"
+                        id="role">
+                        <option>Student</option>
+                        <option>Teacher</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-700">
+                        <i class="fas fa-chevron-down text-xs"></i>
+                    </div>
+                </div>
+            </div>
+
+            <button
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transform transition hover:scale-[1.02] duration-200 shadow-md"
+                type="button" onclick="window.location.href='login.html'">
+                Register
+            </button>
+
+            <div class="text-center mt-6">
+                <p class="text-gray-600 text-sm">Already have an account? <a href="login.html"
+                        class="text-blue-600 hover:text-blue-800 font-bold">Login</a></p>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student-Teacher Feedback System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        .bg-gradient-custom {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gradient-custom min-h-screen flex items-center justify-center p-4">
+
+    <div class="container mx-auto max-w-6xl glass-card rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row h-[80vh]">
+        <!-- Left Side: Branding -->
+        <div class="md:w-1/2 p-10 flex flex-col justify-center text-white bg-black/20">
+            <h1 class="text-5xl font-bold mb-4">Student–Teacher <br/>Feedback System</h1>
+            <p class="text-xl italic mb-6 text-gray-200">"Empowering education through constructive dialogue."</p>
+            <p class="text-gray-300 leading-relaxed">
+                Seamlessly connect, share feedback, and improve the learning experience. 
+                Our platform bridges the gap between students and educators for a better tomorrow.
+            </p>
+        </div>
+
+        <!-- Right Side: Login Form -->
+        <div class="md:w-1/2 p-10 flex flex-col justify-center bg-white/10 relative">
+            <div class="glass-card p-8 rounded-xl w-full max-w-md mx-auto">
+                <h2 class="text-3xl font-bold text-white text-center mb-8">Welcome Back</h2>
+                
+                <form action="student_dashboard.html"> <!-- Placeholder action for demo -->
+                    <div class="mb-6">
+                        <label class="block text-gray-200 text-sm font-bold mb-2" for="email">Email Address</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+                                <i class="fas fa-envelope"></i>
+                            </span>
+                            <input class="w-full bg-white/20 text-white border border-gray-400/30 rounded-lg py-3 pl-10 px-4 focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder-gray-300" id="email" type="email" placeholder="you@example.com">
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-200 text-sm font-bold mb-2" for="password">Password</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+                                <i class="fas fa-lock"></i>
+                            </span>
+                            <input class="w-full bg-white/20 text-white border border-gray-400/30 rounded-lg py-3 pl-10 px-4 focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder-gray-300" id="password" type="password" placeholder="••••••••">
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-center mb-6">
+                         <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105 duration-300 w-full" type="button" onclick="window.location.href='student_dashboard.html'">
+                            Login
+                        </button>
+                    </div>
+
+                    <div class="text-center mb-6">
+                        <p class="text-gray-300 text-sm mb-4">Or continue with</p>
+                        <div class="flex justify-center space-x-4">
+                            <button class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition w-10 h-10 flex items-center justify-center" title="Google"><i class="fab fa-google"></i></button>
+                            <button class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition w-10 h-10 flex items-center justify-center" title="Facebook"><i class="fab fa-facebook-f"></i></button>
+                            <button class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition w-10 h-10 flex items-center justify-center" title="GitHub"><i class="fab fa-github"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="register.html" class="text-blue-300 hover:text-white transition text-sm">Don't have an account? <span class="font-bold underline">Register</span></a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
